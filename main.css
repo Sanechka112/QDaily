@@ -1,41 +1,66 @@
-@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&display=swap');
 
-* {
-    font: Comfortaa;
+:root {
+  --brand-color: #0066cc;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
   font-family: "Comfortaa", sans-serif;
-  font-optical-sizing: auto;
-  font-style: normal;
 }
+
+.app-container {
+  max-width: 720px;
+}
+
+.app-title {
+  color: var(--brand-color);
+  font-size: 2.4rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.task-counter {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.priority-select {
+  max-width: 135px;
+}
+
+.task-item {
+  transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.2s ease;
+  border-radius: 8px !important;
+  margin-bottom: 6px;
+  border: 1px solid #e9ecef !important;
+}
+
+.task-item:hover {
+  background-color: #f8f9fa;
+}
+
+.task-item--removing {
+  opacity: 0;
+  transform: translateX(14px);
+}
+
+.task-text {
+  word-break: break-word;
+  cursor: pointer;
+  user-select: none;
+}
+
 .complete {
-    text-decoration: line-through;
-    color: #60cd7b;
-    opacity: 75%;
-  }
-
-  h1 {
-    color: #06c;
-    text-shadow: black;
-    font-size: 40Px;
-    font-weight: bold;
-  }
-
-  html {
-    scroll-behavior: smooth;
-  }
-
-  .task-counter {
-    font-size: 0.9rem;
-    color: #6c757d;
+  text-decoration: line-through;
+  color: #198754;
+  opacity: 0.65;
 }
 
-.task-counter span {
-    font-weight: bold;
-    color: #0d6efd;
+.priority-badge {
+  font-size: 0.7rem;
+  padding: 0.25em 0.55em;
 }
- #completed-tasks {
-  color: green;
- }
-
- #remaining-tasks {
-  color: red;
- }
