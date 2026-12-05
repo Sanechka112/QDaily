@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap');
+
+* {
+    font: Comfortaa;
+  font-family: "Comfortaa", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.complete {
+    text-decoration: line-through;
+    color: #60cd7b;
+    opacity: 75%;
+  }
+
+  h1 {
+    color: #06c;
+    text-shadow: black;
+    font-size: 40Px;
+    font-weight: bold;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .task-counter {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.task-counter span {
+    font-weight: bold;
+    color: #0d6efd;
+}
+ #completed-tasks {
+  color: green;
+ }
+
+ #remaining-tasks {
+  color: red;
+ }
