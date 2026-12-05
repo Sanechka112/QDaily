@@ -1,17 +1,19 @@
-# QDaily — Daily Task Manager
+# QDaily — Daily Task Manager & Productivity Tracker
 
-A clean, responsive web-based daily planner and task tracker with live progress counters, built with HTML5, CSS3, Bootstrap 5, and JavaScript.
+A clean, responsive single-page task manager built with **Vanilla JavaScript (ES6+)**, **HTML5**, **CSS3**, and **Bootstrap 5**. Designed with a centralized state architecture, persistent browser storage, and XSS-safe DOM rendering.
 
 ## Key Features
 
-- **Task Management:** Add new tasks with form validation, mark items as completed with visual strikethrough indicators, and remove tasks with smooth animations.
-- **Live Progress Counters:** Real-time calculation of total, completed, and remaining tasks.
-- **Responsive UI:** Adaptive layout powered by Bootstrap 5 and Bootstrap Icons with custom Google Fonts (`Comfortaa`) typography.
+- **Persistent Storage:** Automatically saves tasks, completion states, and priorities to `localStorage`.
+- **Task Priorities & Inline Editing:** Assign priority levels (`Normal`, `High`, `Urgent`) and edit any task inline via double-click (`Enter` to save, `Esc` to cancel).
+- **Real-Time Filtering & Analytics:** Filter tasks by status (`All`, `Active`, `Completed`), track live completion statistics with a dynamic progress bar, and bulk-clear completed items.
+- **Security & Performance:** Uses `DocumentFragment` for batched DOM updates, event delegation for dynamic list items, and strict `textContent` rendering to prevent XSS vulnerabilities.
 
 ## Tech Stack
 
-- **Markup & Styling:** HTML5, CSS3, Bootstrap 5.3, Bootstrap Icons
-- **Logic:** JavaScript (ES6+), jQuery 3.6
+- **Core:** Vanilla JavaScript (ES6+), HTML5, CSS3
+- **UI Framework:** Bootstrap 5.3, Bootstrap Icons, Google Fonts (`Comfortaa`)
+- **Browser APIs:** Web Storage (`localStorage`), DOM Event Delegation
 
 ## Getting Started
 
