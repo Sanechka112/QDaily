@@ -1,0 +1,15 @@
+# IDE & Editors
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# Archives & Backups
+*.rar
+*.zip
+*.7z
+
+# OS generated files
+.DS_Store
+Thumbs.db
